@@ -2,3 +2,5 @@
 build/
 project-group-02-Backend/gradlew.bat
 project-group-02-Backend/bin
+config.bat
+node_modules
